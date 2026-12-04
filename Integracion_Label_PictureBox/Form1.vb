@@ -13,17 +13,11 @@ Public Class Form1
             .Text = "Ejemplo de Integración de Datos"
             .BackColor = Color.Transparent
             .ForeColor = Color.Lime
-            .Font = New Font(
-                "Arial",
-                26,
-                FontStyle.Bold
-            )
-
+            .Font = New Font("Arial", 26, FontStyle.Bold)
             .Location = New Point(35, 35)
             .Size = New Size(370, 160)
             .BringToFront()
             .ActualizarTransparencia()
-
         End With
 
         Dim LabelTransparente2 = New LabelTransparente()
@@ -32,18 +26,13 @@ Public Class Form1
         PictureBox3.Parent = PictureBox2
         PictureBox3.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox3.Location = New Point(150, 50)
-
         LabelTransparente2.Parent = PictureBox2
         With LabelTransparente2
             .PictureBoxFondo = PictureBox3
             .Text = "Ejemplo 2 de Integración de Datos"
             .BackColor = Color.Transparent
             .ForeColor = Color.Lime
-            .Font = New Font(
-                "Arial",
-                26,
-                FontStyle.Bold
-            )
+            .Font = New Font("Arial", 26, FontStyle.Bold)
             .Location = New Point(85, 55)
             .Size = New Size(370, 160)
             .BringToFront()
