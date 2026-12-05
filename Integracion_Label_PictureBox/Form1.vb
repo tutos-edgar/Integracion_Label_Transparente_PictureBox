@@ -39,5 +39,41 @@ Public Class Form1
             .ActualizarTransparencia()
         End With
 
+        'PictureBox3.Parent = PictureBox2
+        'Label1.Parent = PictureBox2
+        'Label1.Location = New Point(20, 50)
+        'PictureBox3.Location = New Point(15, 50)
+        'Label1.Visible = False
+        'PictureBox3.Visible = False
+        'PictureBox2.Invalidate()
+
+    End Sub
+
+    Private Sub PictureBox2_Click(sender As Object, e As EventArgs) Handles PictureBox2.Click
+
+
+    End Sub
+
+    Private Sub PictureBox2_Paint(sender As Object, e As PaintEventArgs) Handles PictureBox2.Paint
+        Dim g As Graphics = e.Graphics
+        g.SmoothingMode = Drawing2D.SmoothingMode.AntiAlias
+
+        g.TextRenderingHint = Drawing.Text.TextRenderingHint.AntiAlias
+        'Dibujar segunda imagen
+        If PictureBox3.Image IsNot Nothing Then
+            g.DrawImage(PictureBox3.Image, PictureBox3.Bounds)
+        End If
+        Dim texto As String = Label1.Text
+
+        Using fuente As New Font("Arial", 38, FontStyle.Bold)
+            Dim posicion As New RectangleF(Label1.Left, Label1.Top, Label1.Width, Label1.Height)
+            Using brillo As New SolidBrush(Color.FromArgb(70, 80, 255, 50))
+                g.DrawString(texto, fuente, brillo, posicion.X + 2, posicion.Y)
+            End Using
+
+            Using pincel As New SolidBrush(Color.LimeGreen)
+                g.DrawString(texto, fuente, pincel, posicion)
+            End Using
+        End Using
     End Sub
 End Class
