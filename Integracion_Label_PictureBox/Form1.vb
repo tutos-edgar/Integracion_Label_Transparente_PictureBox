@@ -4,7 +4,7 @@ Public Class Form1
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         Dim LabelTransparente1 = New LabelTransparente()
-        Panel1.BackColor = Color.DarkOrange
+        Panel1.BackColor = Color.Transparent
         PictureBox1.Parent = Panel1
         PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
         LabelTransparente1.Parent = Panel1

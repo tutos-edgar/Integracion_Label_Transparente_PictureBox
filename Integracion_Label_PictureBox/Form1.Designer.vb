@@ -36,7 +36,8 @@ Partial Class Form1
         ' 
         ' Panel1
         ' 
-        Panel1.BackColor = Color.DarkOrange
+        Panel1.BackColor = Color.Transparent
+        Panel1.BackgroundImage = CType(resources.GetObject("Panel1.BackgroundImage"), Image)
         Panel1.Controls.Add(PictureBox1)
         Panel1.Location = New Point(12, 28)
         Panel1.Name = "Panel1"
@@ -56,9 +57,11 @@ Partial Class Form1
         ' PictureBox2
         ' 
         PictureBox2.BackColor = Color.FromArgb(CByte(255), CByte(128), CByte(0))
+        PictureBox2.Image = CType(resources.GetObject("PictureBox2.Image"), Image)
         PictureBox2.Location = New Point(654, 57)
         PictureBox2.Name = "PictureBox2"
         PictureBox2.Size = New Size(659, 454)
+        PictureBox2.SizeMode = PictureBoxSizeMode.StretchImage
         PictureBox2.TabIndex = 1
         PictureBox2.TabStop = False
         ' 
